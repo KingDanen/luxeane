@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #f9fafb; /* abu-abu muda biar lebih elegan */
+  color: #111; /* teks default lebih gelap */
+}
